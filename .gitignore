@@ -1,0 +1,6 @@
+/findit
+*.db
+*.tmp
+.DS_Store
+.vscode/
+*.dSYM/

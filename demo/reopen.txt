@@ -1,0 +1,4 @@
+history
+match 1
+search wallet
+quit

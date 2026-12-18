@@ -1,0 +1,11 @@
+PASS empty search => True
+PASS invalid date and missing ID => (True, True, True)
+PASS rank, exclude same side and backpack => [(3, 100), (2, 80), (4, 80)]
+PASS ties after reload => [(3, 100), (2, 80), (4, 80)]
+PASS reject different category => True
+PASS no change on failure => True
+PASS return pair => True
+PASS reopen, history and active wallet search => (2, True, True)
+PASS no matching category => True
+PASS category alone earns 40 => True
+PASS corrupt data preserved => bad row

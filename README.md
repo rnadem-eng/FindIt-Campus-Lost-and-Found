@@ -109,9 +109,13 @@ Robeul Nadem chose the lost-and-found use case, the terminal-first scope and the
 
 ## AI use and reflection
 
-ChatGPT/Codex proposed the weighted scores and generated the implementation, test scripts, documentation and terminal captures. Codex compiled the program and ran the checks. I chose to postpone the suggested web interface so the first version could focus on the desk workflow.
+Last semester, I lost my wallet in a classroom. I eventually got it back, but finding it took a lot of effort. That experience inspired me to choose this project.
 
-The tie test illustrates why a secondary key matters. The location difference leaves two wallets at 80 points, and the smaller ID wins consistently. A useful next exercise is to change one weight, predict the new scores and check them against the program.
+I used ChatGPT to structure my plan before implementation. ChatGPT and Codex also helped generate some portion of the code, matching algorithm, tests, and documentation. I chose a terminal-based application to keep the first version simple.
+
+I personally tested the matching scores, return process, and search results. I learned how hashing, merge sort, and weighted matching can solve everyday problems. I still need practice adjusting matching scores.
+
+In the future, I plan to turn FindIt into a web application so students can easily report and recover lost items from their phones.
 
 ## Sources and credits
 

@@ -111,7 +111,7 @@ Robeul Nadem chose the lost-and-found use case, the terminal-first scope and the
 
 Last semester, I lost my wallet in a classroom. I eventually got it back, but finding it took a lot of effort. That experience inspired me to choose this project.
 
-I used ChatGPT to structure my plan before implementation. ChatGPT and Codex also helped generate some portion of the code, matching algorithm, tests, and documentation. I chose a terminal-based application to keep the first version simple.
+I used ChatGPT to structure my plan before implementation. ChatGPT and Codex also helped generate some portions of the code, matching algorithm, tests, and documentation. I chose a terminal-based application to keep the first version simple.
 
 I personally tested the matching scores, return process, and search results. I learned how hashing, merge sort, and weighted matching can solve everyday problems. I still need practice adjusting matching scores.
 

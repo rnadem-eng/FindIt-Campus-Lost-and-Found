@@ -18,4 +18,4 @@ The first release will run locally in a C++23 terminal. A worker can report an i
 
 A future web interface could let students submit reports from their phones. Keep that outside this release.
 
-This plan was prepared with ChatGPT before generating the implementation.
+This plan was prepared by me and structured with ChatGPT before generating the implementation. (Last semester I lost my wallet in the classroom and found back with big hustle)
